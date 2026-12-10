@@ -1,0 +1,13 @@
+{
+  "kv_threshold_pct": 6.34,
+  "itl_ms_short_in": 9.67,
+  "ttft_ms_short_in": 17.2,
+  "itl_ms_balanced": 10.36,
+  "ttft_ms_balanced": 26.5,
+  "itl_ms_long_in": 11.96,
+  "ttft_ms_long_in": 78.1,
+  "edge_kv_pct_short_in": 8.45,
+  "edge_kv_pct_balanced": 22.8,
+  "edge_kv_pct_long_in": 20.18,
+  "max_unfinished_frac": 0.0
+}
